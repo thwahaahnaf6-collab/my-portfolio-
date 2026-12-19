@@ -14,16 +14,7 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/7e9d43236613159.Y3JvcCwxMjY1LDk5MCw2NSww.png",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/7e9d43236613159.Y3JvcCwxMjY1LDk5MCw2NSww.png",
     "url": "https://www.behance.net/gallery/236613159/Gladomen-mens-skincare",
-    "tags": [
-      "Logo",
-      "Package",
-      "Product Label",
-      "Ingredients",
-      "Brochure",
-      "Website Banners",
-      "Hiring Posters",
-      "Social Media"
-    ],
+    "tags": ["Logo", "Package", "Product Label", "Ingredients", "Brochure", "Website Banners", "Hiring Posters", "Social Media"],
     "description": "Complete brand identity and visual suite for Gladomen men's skincare spanning logo design, packaging, product labels, brochure layout, website banners, hiring posters, and social media creatives."
   },
   {
@@ -38,11 +29,7 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/8447d4227761877.Y3JvcCwzNTAwLDI3MzcsMCwzODE.jpg",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/8447d4227761877.Y3JvcCwzNTAwLDI3MzcsMCwzODE.jpg",
     "url": "https://www.behance.net/gallery/227761877/Nature-Club-Gems-College",
-    "tags": [
-      "Graphic Design",
-      "Illustration",
-      "Advertising"
-    ],
+    "tags": ["Graphic Design", "Illustration", "Advertising"],
     "description": "Poster series and visual campaign crafted for the Nature Club at GEMS Arts and Science College."
   },
   {
@@ -57,11 +44,7 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/b21211227760557.Y3JvcCwyNjAwLDIwMzMsMCwyODM.jpg",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/b21211227760557.Y3JvcCwyNjAwLDIwMzMsMCwyODM.jpg",
     "url": "https://www.behance.net/gallery/227760557/MS-Academy-islamic-posters",
-    "tags": [
-      "Graphic Design",
-      "Illustration",
-      "Advertising"
-    ],
+    "tags": ["Graphic Design", "Illustration", "Advertising"],
     "description": "Editorial poster collection designed for MS Academy combining typographic hierarchy with illustrated compositions."
   },
   {
@@ -76,11 +59,7 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/200fdd227760317.Y3JvcCwzNTAwLDI3MzcsMCwzODE.jpg",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/200fdd227760317.Y3JvcCwzNTAwLDI3MzcsMCwzODE.jpg",
     "url": "https://www.behance.net/gallery/227760317/Beauty-call-posters",
-    "tags": [
-      "Graphic Design",
-      "Illustration",
-      "Advertising"
-    ],
+    "tags": ["Graphic Design", "Illustration", "Advertising"],
     "description": "Advertising and promotional poster series created with focus on visual rhythm and bold art direction."
   },
   {
@@ -95,11 +74,7 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/2b9488201613853.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/2b9488201613853.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "url": "https://www.behance.net/gallery/201613853/ADAX-resort-booking-app",
-    "tags": [
-      "UI/UX Design",
-      "Mobile App",
-      "Booking Flow"
-    ],
+    "tags": ["UI/UX Design", "Mobile App", "Booking Flow"],
     "description": "Mobile UI/UX concept for ADAX resort discovery and reservation, emphasizing clean navigation and effortless booking."
   },
   {
@@ -114,10 +89,7 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/8a5392201635209.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/8a5392201635209.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "url": "https://www.behance.net/gallery/201635209/ROYAALIO-login-pages",
-    "tags": [
-      "UI/UX Design",
-      "Authentication UI"
-    ],
+    "tags": ["UI/UX Design", "Authentication UI"],
     "description": "Authentication and onboarding interface explorations designed for ROYAALIO with crisp visual balance."
   },
   {
@@ -132,11 +104,7 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/d89d09201692721.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/d89d09201692721.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "url": "https://www.behance.net/gallery/201692721/Nuerobots-software-company-website-landing-page",
-    "tags": [
-      "Design",
-      "UI/UX Design",
-      "Figma"
-    ],
+    "tags": ["Design", "UI/UX Design", "Figma"],
     "description": "Landing page design crafted in Figma for Nuerobots software company, structured around clarity and modern web hierarchy."
   },
   {
@@ -151,20 +119,24 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/84439b201614123.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/84439b201614123.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "url": "https://www.behance.net/gallery/201614123/Rent-A-Car",
-    "tags": [
-      "UI/UX Case Study",
-      "Mobile App"
-    ],
+    "tags": ["UI/UX Case Study", "Mobile App"],
     "description": "Uncover the ease of our car rental app — whether for real-time bookings or advance planning, enjoy a comfortable user experience with our interface."
   }
 ];
 /* BEHANCE_DATA_END */
+
+/* HIDDEN_BEHANCE_START */
+window.PORTFOLIO_HIDDEN_GALLERIES = [];
+/* HIDDEN_BEHANCE_END */
 
 (() => {
   "use strict";
 
   const BEHANCE_RSS_URL = "https://www.behance.net/feeds/user?username=thwahaahnaf";
   const CACHE_KEY = "thwaha_behance_works_v1";
+  const REELS_CACHE_KEY = "thwaha_behance_reels_v1";
+  const DELETED_WORKS_KEY = "thwaha_deleted_works_v1";
+  const DELETED_REELS_KEY = "thwaha_deleted_reels_v1";
   const IDB_NAME = "thwaha_portfolio_uploads_v1";
   const IDB_WORKS_STORE = "works";
   const IDB_REELS_STORE = "reels";
@@ -214,6 +186,59 @@ window.PORTFOLIO_WORKS = [
     });
   }
 
+  async function idbDelete(storeName, key) {
+    try {
+      const db = await openUploadDb();
+      return await new Promise((resolve, reject) => {
+        const tx = db.transaction(storeName, "readwrite");
+        tx.objectStore(storeName).delete(key);
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => reject(tx.error);
+      });
+    } catch {
+      return undefined;
+    }
+  }
+
+  function readIdList(storageKey) {
+    try {
+      const raw = localStorage.getItem(storageKey);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function addIdToList(storageKey, value) {
+    if (!value) return;
+    const list = readIdList(storageKey);
+    if (!list.includes(value)) {
+      list.push(value);
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(list));
+      } catch {
+        // Ignore storage error
+      }
+    }
+  }
+
+  function getHiddenGallerySet() {
+    const serverHidden = Array.isArray(window.PORTFOLIO_HIDDEN_GALLERIES)
+      ? window.PORTFOLIO_HIDDEN_GALLERIES
+      : [];
+    const localHidden = readIdList(DELETED_WORKS_KEY);
+    return new Set([...serverHidden, ...localHidden]);
+  }
+
+  function getHiddenReelSet() {
+    const serverHidden = Array.isArray(window.PORTFOLIO_HIDDEN_REELS)
+      ? window.PORTFOLIO_HIDDEN_REELS
+      : [];
+    const localHidden = readIdList(DELETED_REELS_KEY);
+    return new Set([...serverHidden, ...localHidden]);
+  }
+
   function numberWorks(list) {
     return list.map((item, idx) => ({
       ...item,
@@ -225,12 +250,35 @@ window.PORTFOLIO_WORKS = [
     clearWorksCache() {
       try {
         sessionStorage.removeItem(CACHE_KEY);
+        sessionStorage.removeItem(REELS_CACHE_KEY);
       } catch {
         // Ignore
       }
     },
 
+    filterHiddenWorks(list) {
+      const hidden = getHiddenGallerySet();
+      return numberWorks(
+        (list || []).filter((item) => {
+          const gid = extractGalleryId(item.url);
+          return !hidden.has(item.id) && (!gid || !hidden.has(gid));
+        })
+      );
+    },
+
+    filterHiddenReels(list) {
+      const hidden = getHiddenReelSet();
+      return numberWorks(
+        (list || []).filter((item) => {
+          if (item.type === "etc") return true;
+          const gid = extractGalleryId(item.url);
+          return !hidden.has(item.id) && (!gid || !hidden.has(`behance-reel-${gid}`));
+        })
+      );
+    },
+
     async loadLocalWorks() {
+      window.PORTFOLIO_WORKS = this.filterHiddenWorks(window.PORTFOLIO_WORKS);
       const records = await idbGetAll(IDB_WORKS_STORE);
       if (!records.length) return window.PORTFOLIO_WORKS;
 
@@ -257,7 +305,7 @@ window.PORTFOLIO_WORKS = [
           };
         });
 
-      window.PORTFOLIO_WORKS = numberWorks([...localEntries, ...window.PORTFOLIO_WORKS]);
+      window.PORTFOLIO_WORKS = this.filterHiddenWorks([...localEntries, ...window.PORTFOLIO_WORKS]);
       return window.PORTFOLIO_WORKS;
     },
 
@@ -266,8 +314,29 @@ window.PORTFOLIO_WORKS = [
       return this.loadLocalWorks();
     },
 
+    async deleteLocalWorks(worksList) {
+      const idSet = new Set();
+      for (const work of worksList || []) {
+        await idbDelete(IDB_WORKS_STORE, work.id);
+        addIdToList(DELETED_WORKS_KEY, work.id);
+        idSet.add(work.id);
+        const gid = extractGalleryId(work.url);
+        if (gid) addIdToList(DELETED_WORKS_KEY, gid);
+      }
+      this.clearWorksCache();
+      window.PORTFOLIO_WORKS = this.filterHiddenWorks(
+        window.PORTFOLIO_WORKS.filter((item) => !idSet.has(item.id))
+      );
+      return window.PORTFOLIO_WORKS;
+    },
+
+    async deleteLocalWork(work) {
+      return this.deleteLocalWorks([work]);
+    },
+
     async loadLocalReels() {
-      const base = window.PORTFOLIO_REELS || [];
+      const base = this.filterHiddenReels(window.PORTFOLIO_REELS || []);
+      window.PORTFOLIO_REELS = base;
       const records = await idbGetAll(IDB_REELS_STORE);
       if (!records.length) return base;
 
@@ -286,13 +355,30 @@ window.PORTFOLIO_WORKS = [
       const combined = [...withoutEtc, ...localReels];
       if (etcCard) combined.push(etcCard);
 
-      window.PORTFOLIO_REELS = numberWorks(combined);
+      window.PORTFOLIO_REELS = this.filterHiddenReels(combined);
       return window.PORTFOLIO_REELS;
     },
 
     async saveLocalReel(reelRecord) {
       await idbPut(IDB_REELS_STORE, reelRecord);
       return this.loadLocalReels();
+    },
+
+    async deleteLocalReels(reelIds) {
+      const idSet = new Set(reelIds || []);
+      for (const reelId of idSet) {
+        await idbDelete(IDB_REELS_STORE, reelId);
+        addIdToList(DELETED_REELS_KEY, reelId);
+      }
+      this.clearWorksCache();
+      window.PORTFOLIO_REELS = this.filterHiddenReels(
+        (window.PORTFOLIO_REELS || []).filter((item) => item.type === "etc" || !idSet.has(item.id))
+      );
+      return window.PORTFOLIO_REELS;
+    },
+
+    async deleteLocalReel(reelId) {
+      return this.deleteLocalReels([reelId]);
     }
   };
 
@@ -330,9 +416,23 @@ window.PORTFOLIO_WORKS = [
     return { image, fallback };
   }
 
+  function isBehanceVideoEntry(title, cleanDesc, rawHtml) {
+    const text = `${title} ${cleanDesc}`.toLowerCase();
+    const html = String(rawHtml || "").toLowerCase();
+    if (/\.(mp4|mov|webm)\b/.test(html) || /<video\b/.test(html)) {
+      return true;
+    }
+    return /\b(video|videos|videography|reel|reels|edit|editing|motion\s+graphics|motion\s+reel|showreel|film|teaser|trailer|promo\s+video)\b/.test(text);
+  }
+
+  function extractVideoSrcFromHtml(rawHtml) {
+    const match = String(rawHtml || "").match(/https?:\/\/[^\s'"]+\.(?:mp4|webm|mov)(?:\?[^\s'"]*)?/i);
+    return match ? match[0] : null;
+  }
+
   function mergeFeedItems(feedItems) {
     if (!Array.isArray(feedItems) || !feedItems.length) {
-      return window.PORTFOLIO_WORKS;
+      return { works: window.PORTFOLIO_WORKS, reels: window.PORTFOLIO_REELS || [] };
     }
 
     const existingByGallery = new Map();
@@ -346,19 +446,18 @@ window.PORTFOLIO_WORKS = [
       }
     });
 
+    const currentReels = Array.isArray(window.PORTFOLIO_REELS) ? window.PORTFOLIO_REELS : [];
+    const existingReelIds = new Set(currentReels.map((r) => r.id));
+    const hiddenGalleries = getHiddenGallerySet();
+    const hiddenReels = getHiddenReelSet();
     const seenGids = new Set();
-    const merged = [...customLocalWorks];
+    const mergedWorks = [...customLocalWorks];
+    const newBehanceReels = [];
 
     feedItems.forEach((entry) => {
       const link = entry.link || entry.url || "";
       const gid = extractGalleryId(link);
       if (gid) seenGids.add(gid);
-
-      const existing = gid ? existingByGallery.get(gid) : null;
-      if (existing) {
-        merged.push(existing);
-        return;
-      }
 
       const title = String(entry.title || "Behance Project").trim();
       const rawDesc = entry.description || "";
@@ -366,9 +465,40 @@ window.PORTFOLIO_WORKS = [
       const { image, fallback } = entry.image
         ? { image: entry.image, fallback: entry.fallback || entry.image }
         : extractImageFromDesc(rawDesc);
-      const { category, categoryLabel } = inferCategory(title, cleanDesc);
+      const existingWork = gid ? existingByGallery.get(gid) : null;
 
-      merged.push({
+      // Route Behance video/editing/reel projects to Page 4 (Videography & Editing),
+      // while posters/images/UIUX projects go to Page 3 (Works).
+      const reelId = gid ? `behance-reel-${gid}` : `behance-reel-${title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+      if (!existingWork && isBehanceVideoEntry(title, cleanDesc, rawDesc)) {
+        if (!hiddenReels.has(reelId) && !existingReelIds.has(reelId)) {
+          const directVideo = extractVideoSrcFromHtml(rawDesc);
+          newBehanceReels.push({
+            id: reelId,
+            num: "00",
+            type: directVideo ? "video" : "behance-video",
+            title,
+            src: directVideo,
+            image,
+            fallback,
+            url: link,
+            date: entry.date || formatDate(entry.pubDate)
+          });
+        }
+        return;
+      }
+
+      if (gid && hiddenGalleries.has(gid)) {
+        return;
+      }
+
+      if (existingWork) {
+        mergedWorks.push(existingWork);
+        return;
+      }
+
+      const { category, categoryLabel } = inferCategory(title, cleanDesc);
+      mergedWorks.push({
         id: gid ? `behance-${gid}` : title.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
         num: "00",
         title,
@@ -388,22 +518,31 @@ window.PORTFOLIO_WORKS = [
     // Keep any local curated Behance works not currently returned in the RSS window
     window.PORTFOLIO_WORKS.forEach((item) => {
       const gid = extractGalleryId(item.url);
-      if (gid && !seenGids.has(gid)) {
-        merged.push(item);
+      if (gid && !seenGids.has(gid) && !hiddenGalleries.has(gid)) {
+        mergedWorks.push(item);
       }
     });
 
-    const numbered = numberWorks(merged);
+    const numberedWorks = window.PortfolioUploadStore.filterHiddenWorks(mergedWorks);
+    window.PORTFOLIO_WORKS = numberedWorks;
 
-    window.PORTFOLIO_WORKS = numbered;
+    if (newBehanceReels.length) {
+      const withoutEtc = currentReels.filter((r) => r.type !== "etc");
+      const etcCard = currentReels.find((r) => r.type === "etc");
+      const combinedReels = [...withoutEtc, ...newBehanceReels];
+      if (etcCard) combinedReels.push(etcCard);
+      window.PORTFOLIO_REELS = window.PortfolioUploadStore.filterHiddenReels(combinedReels);
+    }
+
     try {
-      // Avoid caching blob: object URLs across sessions in sessionStorage
-      const cacheSafe = numbered.filter((item) => !String(item.image || "").startsWith("blob:"));
+      const cacheSafe = numberedWorks.filter((item) => !String(item.image || "").startsWith("blob:"));
       sessionStorage.setItem(CACHE_KEY, JSON.stringify(cacheSafe));
+      const behanceReels = (window.PORTFOLIO_REELS || []).filter((item) => item.type === "behance-video");
+      sessionStorage.setItem(REELS_CACHE_KEY, JSON.stringify(behanceReels));
     } catch {
       // Ignore storage quota errors
     }
-    return numbered;
+    return { works: window.PORTFOLIO_WORKS, reels: window.PORTFOLIO_REELS || [] };
   }
 
   let pendingSync = null;
@@ -422,7 +561,22 @@ window.PORTFOLIO_WORKS = [
           const parsed = JSON.parse(cached);
           if (Array.isArray(parsed) && parsed.length) {
             const customWorks = window.PORTFOLIO_WORKS.filter((item) => !extractGalleryId(item.url));
-            window.PORTFOLIO_WORKS = numberWorks([...customWorks, ...parsed]);
+            window.PORTFOLIO_WORKS = window.PortfolioUploadStore.filterHiddenWorks([...customWorks, ...parsed]);
+          }
+        }
+        const cachedReels = sessionStorage.getItem(REELS_CACHE_KEY);
+        if (cachedReels && Array.isArray(window.PORTFOLIO_REELS)) {
+          const parsedReels = JSON.parse(cachedReels);
+          if (Array.isArray(parsedReels) && parsedReels.length) {
+            const existingIds = new Set(window.PORTFOLIO_REELS.map((r) => r.id));
+            const newCached = parsedReels.filter((r) => !existingIds.has(r.id));
+            if (newCached.length) {
+              const withoutEtc = window.PORTFOLIO_REELS.filter((r) => r.type !== "etc");
+              const etcCard = window.PORTFOLIO_REELS.find((r) => r.type === "etc");
+              const combined = [...withoutEtc, ...newCached];
+              if (etcCard) combined.push(etcCard);
+              window.PORTFOLIO_REELS = window.PortfolioUploadStore.filterHiddenReels(combined);
+            }
           }
         }
       } catch {
@@ -464,7 +618,7 @@ window.PORTFOLIO_WORKS = [
         }
       }
 
-      return window.PORTFOLIO_WORKS;
+      return { works: window.PORTFOLIO_WORKS, reels: window.PORTFOLIO_REELS || [] };
     })();
 
     return pendingSync;

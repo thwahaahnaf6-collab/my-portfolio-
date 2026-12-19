@@ -271,12 +271,32 @@
                   <button type="button" class="kebab-item" role="menuitem" id="openUploadWorkBtn">
                     + Upload Work
                   </button>
+                  <button type="button" class="kebab-item" role="menuitem" id="toggleDeleteWorksBtn">
+                    Delete Work
+                  </button>
                   <button type="button" class="kebab-item" role="menuitem" id="syncBehanceNowBtn">
                     Sync Behance Now
+                  </button>
+                  <button type="button" class="kebab-item" role="menuitem" id="syncGithubWorksBtn">
+                    Sync to GitHub
                   </button>
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+
+        <div class="selection-bar selection-bar--dark" id="worksSelectionBar" hidden>
+          <div class="selection-status">
+            <span class="selection-badge">SELECTION: ON</span>
+            <span class="selection-count" id="worksSelectionCount">0 selected</span>
+          </div>
+          <div class="selection-actions">
+            <button type="button" class="selection-btn" id="worksSelectAllBtn">Select All</button>
+            <button type="button" class="selection-btn selection-btn--danger" id="worksDeleteSelectedBtn" disabled>
+              Delete Selected
+            </button>
+            <button type="button" class="selection-btn" id="worksSelectionOffBtn">Selection Off</button>
           </div>
         </div>
 
@@ -340,8 +360,28 @@
                 <button type="button" class="kebab-item" role="menuitem" id="openUploadVideoBtn">
                   + Upload Video
                 </button>
+                <button type="button" class="kebab-item" role="menuitem" id="toggleDeleteReelsBtn">
+                  Delete Video
+                </button>
+                <button type="button" class="kebab-item" role="menuitem" id="syncGithubReelsBtn">
+                  Sync to GitHub
+                </button>
               </div>
             </div>
+          </div>
+        </div>
+
+        <div class="selection-bar selection-bar--light" id="reelsSelectionBar" hidden>
+          <div class="selection-status">
+            <span class="selection-badge">SELECTION: ON</span>
+            <span class="selection-count" id="reelsSelectionCount">0 selected</span>
+          </div>
+          <div class="selection-actions">
+            <button type="button" class="selection-btn" id="reelsSelectAllBtn">Select All</button>
+            <button type="button" class="selection-btn selection-btn--danger" id="reelsDeleteSelectedBtn" disabled>
+              Delete Selected
+            </button>
+            <button type="button" class="selection-btn" id="reelsSelectionOffBtn">Selection Off</button>
           </div>
         </div>
 
@@ -481,7 +521,7 @@
 
         <label class="upload-dropzone" for="uploadFileInput">
           <input type="file" id="uploadFileInput" class="upload-file-input" required />
-          <span class="upload-drop-label" id="uploadDropLabel">Choose image file (PNG, JPG, WebP)</span>
+          <span class="upload-drop-label" id="uploadDropLabel">Choose image file (PNG, JPG, WebP &middot; up to 100 MB)</span>
           <span class="upload-file-name" id="uploadFileName">No file selected</span>
         </label>
 
@@ -521,6 +561,26 @@
           <button type="submit" class="btn-solid btn-solid--inverted" id="uploadSubmitBtn">Save &amp; Publish</button>
         </div>
       </form>
+    </div>
+  </div>
+
+  <!-- Monochrome Delete Confirmation Dialog -->
+  <div class="upload-backdrop" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" hidden>
+    <div class="upload-sheet confirm-sheet">
+      <div class="upload-topbar">
+        <span class="upload-kicker">CONFIRM / DELETE</span>
+        <button type="button" class="upload-close-btn" id="confirmCloseBtn" aria-label="Close confirmation dialog">
+          Close &times;
+        </button>
+      </div>
+      <div class="upload-form">
+        <h3 class="upload-title" id="confirmTitle">Delete Item?</h3>
+        <p class="confirm-message" id="confirmMessage">This item will be permanently removed.</p>
+        <div class="upload-actions">
+          <button type="button" class="btn-outline btn-outline--inverted" id="confirmCancelBtn">Cancel</button>
+          <button type="button" class="btn-solid btn-solid--inverted" id="confirmOkBtn">Delete</button>
+        </div>
+      </div>
     </div>
   </div>
 

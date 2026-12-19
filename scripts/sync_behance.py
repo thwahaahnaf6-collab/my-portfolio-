@@ -1,4 +1,4 @@
-"""Sync Behance RSS projects into works-data.js and update index.html counts."""
+"""Sync Behance RSS projects into works-data.js (posters/images) and reels-data.js (videos/reels)."""
 
 from __future__ import annotations
 
@@ -12,10 +12,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WORKS_DATA_PATH = ROOT / "works-data.js"
+REELS_DATA_PATH = ROOT / "reels-data.js"
 INDEX_HTML_PATH = ROOT / "index.html"
 BEHANCE_RSS_URL = "https://www.behance.net/feeds/user?username=thwahaahnaf"
 START_MARKER = "/* BEHANCE_DATA_START */"
 END_MARKER = "/* BEHANCE_DATA_END */"
+HIDDEN_START_MARKER = "/* HIDDEN_BEHANCE_START */"
+HIDDEN_END_MARKER = "/* HIDDEN_BEHANCE_END */"
+REELS_START_MARKER = "/* REELS_DATA_START */"
+REELS_END_MARKER = "/* REELS_DATA_END */"
+HIDDEN_REELS_START_MARKER = "/* HIDDEN_REELS_START */"
+HIDDEN_REELS_END_MARKER = "/* HIDDEN_REELS_END */"
 
 
 def extract_gallery_id(url: str) -> str | None:
@@ -28,6 +35,24 @@ def infer_category(title: str, desc: str) -> tuple[str, str]:
     if re.search(r"\b(ui|ux|ui/ux|app|web|website|landing|login|mobile|dashboard|figma|saas)\b", text):
         return "uiux", "UI/UX Design"
     return "graphic", "Graphic Design & Branding"
+
+
+def is_behance_video(title: str, clean_desc: str, raw_html: str) -> bool:
+    text = f"{title} {clean_desc}".lower()
+    raw_lower = (raw_html or "").lower()
+    if re.search(r"\.(mp4|mov|webm)\b", raw_lower) or "<video" in raw_lower:
+        return True
+    return bool(
+        re.search(
+            r"\b(video|videos|videography|reel|reels|edit|editing|motion\s+graphics|motion\s+reel|showreel|film|teaser|trailer|promo\s+video)\b",
+            text,
+        )
+    )
+
+
+def extract_video_src(raw_html: str) -> str | None:
+    match = re.search(r"""https?://[^\s'"]+\.(?:mp4|webm|mov)(?:\?[^\s'"]*)?""", raw_html or "", re.IGNORECASE)
+    return match.group(0) if match else None
 
 
 def format_pub_date(raw_date: str) -> str:
@@ -54,13 +79,22 @@ def extract_image(raw_html: str) -> tuple[str, str]:
     return image, fallback
 
 
-def load_existing_works(js_text: str) -> list[dict]:
-    start_idx = js_text.index(START_MARKER) + len(START_MARKER)
-    end_idx = js_text.index(END_MARKER)
+def load_marked_json(js_text: str, start_marker: str, end_marker: str, var_name: str) -> list:
+    if start_marker not in js_text or end_marker not in js_text:
+        return []
+    start_idx = js_text.index(start_marker) + len(start_marker)
+    end_idx = js_text.index(end_marker)
     block = js_text[start_idx:end_idx].strip()
-    prefix = "window.PORTFOLIO_WORKS ="
+    prefix = f"window.{var_name} ="
     json_str = block[len(prefix) :].strip().rstrip(";").strip()
-    return json.loads(json_str)
+    return json.loads(json_str) if json_str else []
+
+
+def replace_marked_json(js_text: str, start_marker: str, end_marker: str, var_name: str, data: list) -> str:
+    start_idx = js_text.index(start_marker) + len(start_marker)
+    end_idx = js_text.index(end_marker)
+    new_block = f"\nwindow.{var_name} = " + json.dumps(data, indent=2, ensure_ascii=False) + ";\n"
+    return js_text[:start_idx] + new_block + js_text[end_idx:]
 
 
 def fetch_rss_items() -> list[dict]:
@@ -85,35 +119,68 @@ def fetch_rss_items() -> list[dict]:
     return items
 
 
-def merge_works(existing: list[dict], rss_items: list[dict]) -> list[dict]:
+def merge_feed(
+    existing_works: list[dict],
+    existing_reels: list[dict],
+    rss_items: list[dict],
+    hidden_gids: set[str],
+    hidden_reel_ids: set[str],
+) -> tuple[list[dict], list[dict], int]:
     by_gid = {}
     custom_local = []
-    for work in existing:
+    for work in existing_works:
         gid = extract_gallery_id(work.get("url", ""))
         if gid:
             by_gid[gid] = work
         else:
             custom_local.append(work)
 
-    seen = set()
-    merged = list(custom_local)
+    existing_reel_ids = {str(r.get("id", "")) for r in existing_reels}
+    seen_gids = set()
+    merged_works = list(custom_local)
+    new_reels = []
 
     for item in rss_items:
         gid = extract_gallery_id(item["link"])
         if gid:
-            seen.add(gid)
-
-        if gid and gid in by_gid:
-            merged.append(by_gid[gid])
-            continue
+            seen_gids.add(gid)
 
         title = item["title"] or "Behance Project"
-        clean_desc = strip_html(item["description"])
-        image, fallback = extract_image(item["description"])
+        raw_desc = item["description"]
+        clean_desc = strip_html(raw_desc)
+        image, fallback = extract_image(raw_desc)
+        existing_work = by_gid.get(gid) if gid else None
+
+        reel_id = f"behance-reel-{gid}" if gid else f"behance-reel-{re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')}"
+        if not existing_work and is_behance_video(title, clean_desc, raw_desc):
+            if reel_id not in hidden_reel_ids and reel_id not in existing_reel_ids:
+                direct_video = extract_video_src(raw_desc)
+                new_reels.append(
+                    {
+                        "id": reel_id,
+                        "num": "00",
+                        "type": "video" if direct_video else "behance-video",
+                        "title": title,
+                        "src": direct_video,
+                        "image": image,
+                        "fallback": fallback,
+                        "url": item["link"],
+                        "date": format_pub_date(item["pubDate"]),
+                    }
+                )
+            continue
+
+        if gid and gid in hidden_gids:
+            continue
+
+        if existing_work:
+            merged_works.append(existing_work)
+            continue
+
         category, category_label = infer_category(title, clean_desc)
         slug = f"behance-{gid}" if gid else re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
 
-        merged.append(
+        merged_works.append(
             {
                 "id": slug,
                 "num": "00",
@@ -131,15 +198,23 @@ def merge_works(existing: list[dict], rss_items: list[dict]) -> list[dict]:
             }
         )
 
-    for work in existing:
+    for work in existing_works:
         gid = extract_gallery_id(work.get("url", ""))
-        if gid and gid not in seen:
-            merged.append(work)
+        if gid and gid not in seen_gids and gid not in hidden_gids:
+            merged_works.append(work)
 
-    for idx, work in enumerate(merged, start=1):
+    for idx, work in enumerate(merged_works, start=1):
         work["num"] = str(idx).zfill(2)
 
-    return merged
+    merged_reels = list(existing_reels)
+    if new_reels:
+        without_etc = [r for r in merged_reels if r.get("type") != "etc"]
+        etc_cards = [r for r in merged_reels if r.get("type") == "etc"]
+        merged_reels = without_etc + new_reels + etc_cards
+        for idx, reel in enumerate(merged_reels, start=1):
+            reel["num"] = str(idx).zfill(2)
+
+    return merged_works, merged_reels, len(new_reels)
 
 
 def update_index_counts(works: list[dict]) -> None:
@@ -162,22 +237,31 @@ def update_index_counts(works: list[dict]) -> None:
 
 
 def main() -> None:
-    js_text = WORKS_DATA_PATH.read_text(encoding="utf-8")
-    existing = load_existing_works(js_text)
+    works_js = WORKS_DATA_PATH.read_text(encoding="utf-8")
+    reels_js = REELS_DATA_PATH.read_text(encoding="utf-8")
+    existing_works = load_marked_json(works_js, START_MARKER, END_MARKER, "PORTFOLIO_WORKS")
+    hidden_gids = set(str(x) for x in load_marked_json(works_js, HIDDEN_START_MARKER, HIDDEN_END_MARKER, "PORTFOLIO_HIDDEN_GALLERIES"))
+    existing_reels = load_marked_json(reels_js, REELS_START_MARKER, REELS_END_MARKER, "PORTFOLIO_REELS")
+    hidden_reel_ids = set(str(x) for x in load_marked_json(reels_js, HIDDEN_REELS_START_MARKER, HIDDEN_REELS_END_MARKER, "PORTFOLIO_HIDDEN_REELS"))
+
     rss_items = fetch_rss_items()
     if not rss_items:
-        print("No RSS items returned; keeping existing works.")
+        print("No RSS items returned; keeping existing data.")
         return
 
-    updated = merge_works(existing, rss_items)
-    new_block = "\nwindow.PORTFOLIO_WORKS = " + json.dumps(updated, indent=2, ensure_ascii=False) + ";\n"
-    start_idx = js_text.index(START_MARKER) + len(START_MARKER)
-    end_idx = js_text.index(END_MARKER)
-    updated_js = js_text[:start_idx] + new_block + js_text[end_idx:]
+    updated_works, updated_reels, added_reels = merge_feed(
+        existing_works, existing_reels, rss_items, hidden_gids, hidden_reel_ids
+    )
 
-    WORKS_DATA_PATH.write_text(updated_js, encoding="utf-8")
-    update_index_counts(updated)
-    print(f"Synced {len(updated)} works from Behance RSS.")
+    updated_works_js = replace_marked_json(works_js, START_MARKER, END_MARKER, "PORTFOLIO_WORKS", updated_works)
+    WORKS_DATA_PATH.write_text(updated_works_js, encoding="utf-8")
+    update_index_counts(updated_works)
+
+    if added_reels:
+        updated_reels_js = replace_marked_json(reels_js, REELS_START_MARKER, REELS_END_MARKER, "PORTFOLIO_REELS", updated_reels)
+        REELS_DATA_PATH.write_text(updated_reels_js, encoding="utf-8")
+
+    print(f"Synced {len(updated_works)} works and {added_reels} new Behance reel(s).")
 
 
 if __name__ == "__main__":

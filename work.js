@@ -52,7 +52,8 @@
     }
 
     tagsEl.innerHTML = "";
-    (work.tags || []).forEach((tagText) => {
+    const tagList = Array.isArray(work.tags) ? work.tags : (work.tags ? [work.tags] : []);
+    tagList.forEach((tagText) => {
       const tag = document.createElement("span");
       tag.className = "work-open-tag";
       tag.textContent = tagText;
@@ -104,10 +105,20 @@
 
   // Custom monochrome cursor ring
   if (cursorRing && window.matchMedia("(pointer: fine)").matches) {
+    let cursorX = -100;
+    let cursorY = -100;
+    let cursorRaf = null;
     document.addEventListener("mousemove", (e) => {
+      cursorX = e.clientX;
+      cursorY = e.clientY;
       cursorRing.classList.add("is-visible");
-      cursorRing.style.left = `${e.clientX}px`;
-      cursorRing.style.top = `${e.clientY}px`;
+      if (!cursorRaf) {
+        cursorRaf = requestAnimationFrame(() => {
+          cursorRing.style.setProperty("--cx", `${cursorX}px`);
+          cursorRing.style.setProperty("--cy", `${cursorY}px`);
+          cursorRaf = null;
+        });
+      }
     });
     document.addEventListener("mouseleave", () => {
       cursorRing.classList.remove("is-visible");

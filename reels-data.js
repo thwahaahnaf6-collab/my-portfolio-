@@ -34,3 +34,7 @@ window.PORTFOLIO_REELS = [
   }
 ];
 /* REELS_DATA_END */
+
+/* HIDDEN_REELS_START */
+window.PORTFOLIO_HIDDEN_REELS = [];
+/* HIDDEN_REELS_END */
