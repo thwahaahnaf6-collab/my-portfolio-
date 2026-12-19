@@ -907,8 +907,14 @@
     });
   }
 
+  const isLocalServerHost = ["localhost", "127.0.0.1"].includes(window.location.hostname);
+
   function bindGithubSyncButton(btn) {
     if (!btn) return;
+    if (!isLocalServerHost) {
+      btn.hidden = true;
+      return;
+    }
     btn.addEventListener("click", async () => {
       const originalText = btn.textContent;
       btn.disabled = true;

@@ -44,6 +44,11 @@ function Invoke-PortfolioGitSync([string]$commitMsg) {
       Write-Warning "Committed locally, but push to origin/main requires GitHub login."
       exit 2
     }
+    if ($env:NETLIFY_BUILD_HOOK) {
+      try {
+        Invoke-RestMethod -Method Post -Uri $env:NETLIFY_BUILD_HOOK -TimeoutSec 8 | Out-Null
+      } catch {}
+    }
     Write-Output "Synced latest portfolio changes to GitHub (origin/main)."
   } finally {
     Pop-Location

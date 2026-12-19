@@ -35,3 +35,11 @@ jobs:
           git add works-data.js reels-data.js index.html
           git commit -m "chore: sync works and reels from Behance"
           git push
+
+      - name: Trigger Netlify deploy hook (if configured)
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -n "$NETLIFY_BUILD_HOOK" ]; then
+            curl -fsS -X POST -d '{}' "$NETLIFY_BUILD_HOOK"
+          fi
