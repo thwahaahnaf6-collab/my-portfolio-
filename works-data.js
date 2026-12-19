@@ -14,7 +14,16 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/7e9d43236613159.Y3JvcCwxMjY1LDk5MCw2NSww.png",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/7e9d43236613159.Y3JvcCwxMjY1LDk5MCw2NSww.png",
     "url": "https://www.behance.net/gallery/236613159/Gladomen-mens-skincare",
-    "tags": ["Logo", "Package", "Product Label", "Ingredients", "Brochure", "Website Banners", "Hiring Posters", "Social Media"],
+    "tags": [
+      "Logo",
+      "Package",
+      "Product Label",
+      "Ingredients",
+      "Brochure",
+      "Website Banners",
+      "Hiring Posters",
+      "Social Media"
+    ],
     "description": "Complete brand identity and visual suite for Gladomen men's skincare spanning logo design, packaging, product labels, brochure layout, website banners, hiring posters, and social media creatives."
   },
   {
@@ -29,7 +38,11 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/8447d4227761877.Y3JvcCwzNTAwLDI3MzcsMCwzODE.jpg",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/8447d4227761877.Y3JvcCwzNTAwLDI3MzcsMCwzODE.jpg",
     "url": "https://www.behance.net/gallery/227761877/Nature-Club-Gems-College",
-    "tags": ["Graphic Design", "Illustration", "Advertising"],
+    "tags": [
+      "Graphic Design",
+      "Illustration",
+      "Advertising"
+    ],
     "description": "Poster series and visual campaign crafted for the Nature Club at GEMS Arts and Science College."
   },
   {
@@ -44,7 +57,11 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/b21211227760557.Y3JvcCwyNjAwLDIwMzMsMCwyODM.jpg",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/b21211227760557.Y3JvcCwyNjAwLDIwMzMsMCwyODM.jpg",
     "url": "https://www.behance.net/gallery/227760557/MS-Academy-islamic-posters",
-    "tags": ["Graphic Design", "Illustration", "Advertising"],
+    "tags": [
+      "Graphic Design",
+      "Illustration",
+      "Advertising"
+    ],
     "description": "Editorial poster collection designed for MS Academy combining typographic hierarchy with illustrated compositions."
   },
   {
@@ -59,7 +76,11 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/200fdd227760317.Y3JvcCwzNTAwLDI3MzcsMCwzODE.jpg",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/200fdd227760317.Y3JvcCwzNTAwLDI3MzcsMCwzODE.jpg",
     "url": "https://www.behance.net/gallery/227760317/Beauty-call-posters",
-    "tags": ["Graphic Design", "Illustration", "Advertising"],
+    "tags": [
+      "Graphic Design",
+      "Illustration",
+      "Advertising"
+    ],
     "description": "Advertising and promotional poster series created with focus on visual rhythm and bold art direction."
   },
   {
@@ -74,7 +95,11 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/2b9488201613853.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/2b9488201613853.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "url": "https://www.behance.net/gallery/201613853/ADAX-resort-booking-app",
-    "tags": ["UI/UX Design", "Mobile App", "Booking Flow"],
+    "tags": [
+      "UI/UX Design",
+      "Mobile App",
+      "Booking Flow"
+    ],
     "description": "Mobile UI/UX concept for ADAX resort discovery and reservation, emphasizing clean navigation and effortless booking."
   },
   {
@@ -89,7 +114,10 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/8a5392201635209.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/8a5392201635209.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "url": "https://www.behance.net/gallery/201635209/ROYAALIO-login-pages",
-    "tags": ["UI/UX Design", "Authentication UI"],
+    "tags": [
+      "UI/UX Design",
+      "Authentication UI"
+    ],
     "description": "Authentication and onboarding interface explorations designed for ROYAALIO with crisp visual balance."
   },
   {
@@ -104,7 +132,11 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/d89d09201692721.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/d89d09201692721.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "url": "https://www.behance.net/gallery/201692721/Nuerobots-software-company-website-landing-page",
-    "tags": ["Design", "UI/UX Design", "Figma"],
+    "tags": [
+      "Design",
+      "UI/UX Design",
+      "Figma"
+    ],
     "description": "Landing page design crafted in Figma for Nuerobots software company, structured around clarity and modern web hierarchy."
   },
   {
@@ -119,7 +151,10 @@ window.PORTFOLIO_WORKS = [
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/84439b201614123.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "fallback": "https://mir-s3-cdn-cf.behance.net/projects/404/84439b201614123.Y3JvcCwxNDI4LDExMTcsMTQ4LDA.png",
     "url": "https://www.behance.net/gallery/201614123/Rent-A-Car",
-    "tags": ["UI/UX Case Study", "Mobile App"],
+    "tags": [
+      "UI/UX Case Study",
+      "Mobile App"
+    ],
     "description": "Uncover the ease of our car rental app — whether for real-time bookings or advance planning, enjoy a comfortable user experience with our interface."
   }
 ];
